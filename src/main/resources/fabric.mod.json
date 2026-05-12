@@ -3,7 +3,7 @@
   "id": "creative-hit-mod",
   "version": "${version}",
   "name": "creative-hit-mod",
-  "description": "",
+  "description": "Damages Creative-mode players when hit by sending /damage command to server",
   "authors": [],
   "contact": {},
   "license": "MIT",

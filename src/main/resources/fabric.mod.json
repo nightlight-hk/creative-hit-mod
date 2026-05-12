@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "creative-hit-mod",
+  "version": "${version}",
+  "name": "creative-hit-mod",
+  "description": "",
+  "authors": [],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/creative-hit-mod/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "fabric-datagen": [
+      "org.nightcat.creativeHitMod.client.CreativeHitModDataGenerator"
+    ],
+    "client": [
+      "org.nightcat.creativeHitMod.client.CreativeHitModClient"
+    ],
+    "main": [
+      "org.nightcat.creativeHitMod.CreativeHitMod"
+    ]
+  },
+  "mixins": [
+    "creative-hit-mod.mixins.json",
+    {
+      "config": "creative-hit-mod.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric-api": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}
